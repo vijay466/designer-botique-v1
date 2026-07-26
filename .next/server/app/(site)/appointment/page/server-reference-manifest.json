@@ -1,0 +1,17 @@
+{
+  "node": {
+    "4081f0f1a073b289a0bd1aa8761f69191b9aa96026": {
+      "workers": {
+        "app/(site)/appointment/page": {
+          "moduleId": 50692,
+          "async": false,
+          "exportedName": "submitAppointment",
+          "filename": "lib/services/appointment-service.ts"
+        }
+      },
+      "exportedName": "submitAppointment",
+      "filename": "lib/services/appointment-service.ts"
+    }
+  },
+  "edge": {}
+}

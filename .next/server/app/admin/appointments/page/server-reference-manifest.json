@@ -1,0 +1,53 @@
+{
+  "node": {
+    "0014fe5172707bf1c3a136a9cf3883fd99104c9107": {
+      "workers": {
+        "app/admin/appointments/page": {
+          "moduleId": 93412,
+          "async": false,
+          "exportedName": "listEnquiries",
+          "filename": "lib/services/appointment-service.ts"
+        }
+      },
+      "exportedName": "listEnquiries",
+      "filename": "lib/services/appointment-service.ts"
+    },
+    "00c898db46f3a5536e0713c44b2f0972f58078d4bd": {
+      "workers": {
+        "app/admin/appointments/page": {
+          "moduleId": 93412,
+          "async": false,
+          "exportedName": "listAppointments",
+          "filename": "lib/services/appointment-service.ts"
+        }
+      },
+      "exportedName": "listAppointments",
+      "filename": "lib/services/appointment-service.ts"
+    },
+    "404c67d5ab4418307b8649dfec5ed4b00e98c6968c": {
+      "workers": {
+        "app/admin/appointments/page": {
+          "moduleId": 93412,
+          "async": false,
+          "exportedName": "submitEnquiry",
+          "filename": "lib/services/appointment-service.ts"
+        }
+      },
+      "exportedName": "submitEnquiry",
+      "filename": "lib/services/appointment-service.ts"
+    },
+    "4081f0f1a073b289a0bd1aa8761f69191b9aa96026": {
+      "workers": {
+        "app/admin/appointments/page": {
+          "moduleId": 93412,
+          "async": false,
+          "exportedName": "submitAppointment",
+          "filename": "lib/services/appointment-service.ts"
+        }
+      },
+      "exportedName": "submitAppointment",
+      "filename": "lib/services/appointment-service.ts"
+    }
+  },
+  "edge": {}
+}

@@ -1,0 +1,17 @@
+{
+  "node": {
+    "404c67d5ab4418307b8649dfec5ed4b00e98c6968c": {
+      "workers": {
+        "app/(site)/contact/page": {
+          "moduleId": 73938,
+          "async": false,
+          "exportedName": "submitEnquiry",
+          "filename": "lib/services/appointment-service.ts"
+        }
+      },
+      "exportedName": "submitEnquiry",
+      "filename": "lib/services/appointment-service.ts"
+    }
+  },
+  "edge": {}
+}
