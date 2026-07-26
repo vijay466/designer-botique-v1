@@ -1,0 +1,17 @@
+{
+  "node": {
+    "40093bd8c3f6e6ae28da82e1b136897c3506e2c2cb": {
+      "workers": {
+        "app/admin/homepage/page": {
+          "moduleId": 95266,
+          "async": false,
+          "exportedName": "saveHomepageAction",
+          "filename": "lib/actions/admin-actions.ts"
+        }
+      },
+      "exportedName": "saveHomepageAction",
+      "filename": "lib/actions/admin-actions.ts"
+    }
+  },
+  "edge": {}
+}

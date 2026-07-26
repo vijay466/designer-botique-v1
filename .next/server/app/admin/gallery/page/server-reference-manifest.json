@@ -1,0 +1,17 @@
+{
+  "node": {
+    "4014690947fcfc8adbbc25425f6c89a5d62b4f841e": {
+      "workers": {
+        "app/admin/gallery/page": {
+          "moduleId": 9669,
+          "async": false,
+          "exportedName": "saveGalleryAction",
+          "filename": "lib/actions/admin-actions.ts"
+        }
+      },
+      "exportedName": "saveGalleryAction",
+      "filename": "lib/actions/admin-actions.ts"
+    }
+  },
+  "edge": {}
+}

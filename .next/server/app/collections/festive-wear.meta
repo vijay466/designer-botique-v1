@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(site)/layout,_N_T_/(site)/collections/layout,_N_T_/(site)/collections/[slug]/layout,_N_T_/(site)/collections/[slug]/page,_N_T_/collections/festive-wear"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/!KHNpdGUp/collections/$d$slug/__PAGE__",
+    "/!KHNpdGUp/collections/$d$slug",
+    "/!KHNpdGUp/collections",
+    "/!KHNpdGUp",
+    "/_index",
+    "/_head"
+  ]
+}

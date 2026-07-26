@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FAF6EE;
+  --foreground: #181310;
+
+  --ivory: #FAF6EE;
+  --blush: #EFE1CB;
+  --gold: #C6A05C;
+  --gold-soft: #E4CB98;
+  --rose: #9C6B57;
+  --ink: #181310;
+  --ink-soft: #4A403A;
+  --hairline: rgba(24, 19, 16, 0.1);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-ivory: var(--ivory);
+  --color-blush: var(--blush);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-rose: var(--rose);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-hairline: var(--hairline);
+
+  --font-display: var(--font-cormorant);
+  --font-body: var(--font-jost);
+  --font-eyebrow: var(--font-manrope);
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), sans-serif;
+  font-weight: 300;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--gold);
+  color: var(--ivory);
+}
+
+.font-display {
+  font-family: var(--font-display), serif;
+}
+
+.eyebrow {
+  font-family: var(--font-eyebrow), sans-serif;
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--rose);
+}
+
+/* ---- Media uploader indeterminate progress ---- */
+@keyframes uploadProgress {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(200%); }
+}
+
+/* ---- Hero slide Ken Burns drift ---- */
+@keyframes heroKenBurns {
+  from { transform: scale(1); }
+  to { transform: scale(1.08); }
+}
+
+/* ---- Reveal-on-scroll primitive (paired with useReveal hook) ---- */
+.reveal-up {
+  opacity: 0;
+  transform: translateY(36px);
+  transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal-up.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---- Marquee ---- */
+@keyframes marquee-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.marquee-track {
+  animation: marquee-scroll 32s linear infinite;
+}
+
+/* ---- Horizontal scroller scrollbar ---- */
+.scrollbar-thin::-webkit-scrollbar {
+  height: 3px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: var(--gold);
+}
+
+/* ---- Testimonial fade ---- */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

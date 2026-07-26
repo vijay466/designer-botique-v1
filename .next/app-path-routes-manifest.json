@@ -1,0 +1,20 @@
+{
+  "/(site)/about/page": "/about",
+  "/(site)/appointment/page": "/appointment",
+  "/(site)/collections/[slug]/page": "/collections/[slug]",
+  "/(site)/collections/page": "/collections",
+  "/(site)/contact/page": "/contact",
+  "/(site)/page": "/",
+  "/(site)/products/[slug]/page": "/products/[slug]",
+  "/(site)/products/page": "/products",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/admin/appointments/page": "/admin/appointments",
+  "/admin/enquiries/page": "/admin/enquiries",
+  "/admin/gallery/page": "/admin/gallery",
+  "/admin/homepage/page": "/admin/homepage",
+  "/admin/page": "/admin",
+  "/admin/products/page": "/admin/products",
+  "/api/upload/route": "/api/upload",
+  "/favicon.ico/route": "/favicon.ico"
+}

@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[31804,["/_next/static/chunks/05-c3ty_6dwfk.js","/_next/static/chunks/0wm80bg1n35hn.js","/_next/static/chunks/3ufzc18wb4ozo.js","/_next/static/chunks/3cj9p54vu2_hd.js"],"AdminSidebar"]
+3:I[39756,["/_next/static/chunks/05-c3ty_6dwfk.js","/_next/static/chunks/0wm80bg1n35hn.js"],"default"]
+4:I[37457,["/_next/static/chunks/05-c3ty_6dwfk.js","/_next/static/chunks/0wm80bg1n35hn.js"],"default"]
+0:{"rsc":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/3ufzc18wb4ozo.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3cj9p54vu2_hd.js","async":true}]],["$","div",null,{"className":"min-h-screen bg-ivory","children":[["$","$L2",null,{}],["$","div",null,{"className":"md:pl-[240px]","children":["$","div",null,{"className":"mx-auto max-w-[1200px] px-6 py-10 md:px-10","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"4XbTufuhiyrmMsR76W5r1"}

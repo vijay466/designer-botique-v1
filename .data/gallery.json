@@ -1,0 +1,90 @@
+[
+  {
+    "id": "g-1",
+    "category": "Shoot",
+    "height": "lg",
+    "media": {
+      "id": "gm1",
+      "url": "https://images.unsplash.com/photo-1742891601435-39de27531cc7?auto=format&fit=crop&q=80&w=900&h=1150",
+      "alt": "Bridal editorial shoot in rich reds and gold",
+      "type": "image"
+    }
+  },
+  {
+    "id": "g-2",
+    "category": "Behind the Scenes",
+    "height": "sm",
+    "media": {
+      "id": "gm2",
+      "url": "https://images.unsplash.com/photo-1753162657535-0710ef1888df?auto=format&fit=crop&q=80&w=900&h=700",
+      "alt": "Atelier at work on a new piece",
+      "type": "image"
+    }
+  },
+  {
+    "id": "g-3",
+    "category": "Bridal Moment",
+    "height": "md",
+    "media": {
+      "id": "gm3",
+      "url": "https://images.unsplash.com/photo-1745482036066-5d215ed6b910?auto=format&fit=crop&q=80&w=900&h=950",
+      "alt": "Bridal moment in a hand-finished saree",
+      "type": "image"
+    }
+  },
+  {
+    "id": "g-4",
+    "category": "Shoot",
+    "height": "lg",
+    "media": {
+      "id": "gm4",
+      "url": "https://images.unsplash.com/photo-1623957922726-a527735895d8?auto=format&fit=crop&q=80&w=900&h=1150",
+      "alt": "Reception editorial shoot",
+      "type": "image"
+    }
+  },
+  {
+    "id": "g-5",
+    "category": "Atelier",
+    "height": "sm",
+    "media": {
+      "id": "gm5",
+      "url": "https://images.unsplash.com/photo-1622461962346-a4d6c6ffade5?auto=format&fit=crop&q=80&w=900&h=700",
+      "alt": "Zardozi embroidery detail",
+      "type": "image"
+    }
+  },
+  {
+    "id": "g-6",
+    "category": "Behind the Scenes",
+    "height": "md",
+    "media": {
+      "id": "gm6",
+      "url": "https://images.unsplash.com/photo-1769107805465-bfd41863f1a0?auto=format&fit=crop&q=80&w=900&h=950",
+      "alt": "Inside the ZARI atelier",
+      "type": "image"
+    }
+  },
+  {
+    "id": "g-7",
+    "category": "Bridal Moment",
+    "height": "sm",
+    "media": {
+      "id": "gm7",
+      "url": "https://images.unsplash.com/photo-1729603096945-eca230bcb324?auto=format&fit=crop&q=80&w=900&h=700",
+      "alt": "Festive bridal moment with henna detailing",
+      "type": "image"
+    }
+  },
+  {
+    "id": "g-8",
+    "category": "Shoot",
+    "height": "lg",
+    "media": {
+      "id": "gm8",
+      "url": "https://images.unsplash.com/photo-1742891601435-39de27531cc7?auto=format&fit=crop&q=75&w=900&h=1150",
+      "alt": "Bridal portrait editorial shoot",
+      "type": "image"
+    }
+  }
+]
