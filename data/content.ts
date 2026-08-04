@@ -37,7 +37,7 @@ export const testimonials: Testimonial[] = [
 ];
 
 export const galleryItems: GalleryItem[] = [
-  { id: "g-1", category: "Shoot", height: "lg", media: { id: "gm1", url: unsplash(photo.bridalPortrait, { w: 900, h: 1150 }), alt: "Bridal editorial shoot in rich reds and gold", type: "image" } },
+  //{ id: "g-1", category: "Shoot", height: "lg", media: { id: "gm1", url: unsplash(photo.bridalPortrait, { w: 900, h: 1150 }), alt: "Bridal editorial shoot in rich reds and gold", type: "image" } },
   { id: "g-2", category: "Behind the Scenes", height: "sm", media: { id: "gm2", url: unsplash(photo.atelierDesigner, { w: 900, h: 700 }), alt: "Atelier at work on a new piece", type: "image" } },
   { id: "g-3", category: "Bridal Moment", height: "md", media: { id: "gm3", url: unsplash(photo.saree, { w: 900, h: 950 }), alt: "Bridal moment in a hand-finished saree", type: "image" } },
   { id: "g-4", category: "Shoot", height: "lg", media: { id: "gm4", url: unsplash(photo.receptionGown, { w: 900, h: 1150 }), alt: "Reception editorial shoot", type: "image" } },
@@ -66,14 +66,14 @@ export const craftHighlights: CraftHighlight[] = [
 ];
 
 export const heroSlides: HeroSlide[] = [
-  {
-    id: "hero-1",
-    eyebrow: "Est. Heritage · Handwoven Couture",
-    headline: "Every thread carries a story worth keeping.",
-    subline:
-      "ZARI is a couture atelier for bridal and occasion wear — where centuries-old embroidery meets a quieter, modern silhouette.",
-    image: { id: "hero-img-1", url: unsplash(photo.bridalPortrait, { w: 2400, h: 1500, q: 85 }), alt: "Bride in rich red and gold bridal wear", type: "image" },
-  },
+  // {
+  //   id: "hero-1",
+  //   eyebrow: "Est. Heritage · Handwoven Couture",
+  //   headline: "Every thread carries a story worth keeping.",
+  //   subline:
+  //     "ZARI is a couture atelier for bridal and occasion wear — where centuries-old embroidery meets a quieter, modern silhouette.",
+  //   image: { id: "hero-img-1", url: unsplash(photo.bridalPortrait, { w: 2400, h: 1500, q: 85 }), alt: "Bride in rich red and gold bridal wear", type: "image" },
+  // },
   {
     id: "hero-2",
     eyebrow: "The Reception Edit",

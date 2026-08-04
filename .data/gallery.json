@@ -1,15 +1,5 @@
 [
-  {
-    "id": "g-1",
-    "category": "Shoot",
-    "height": "lg",
-    "media": {
-      "id": "gm1",
-      "url": "https://images.unsplash.com/photo-1742891601435-39de27531cc7?auto=format&fit=crop&q=80&w=900&h=1150",
-      "alt": "Bridal editorial shoot in rich reds and gold",
-      "type": "image"
-    }
-  },
+ 
   {
     "id": "g-2",
     "category": "Behind the Scenes",
